@@ -1,0 +1,73 @@
+# =========================
+# GLOBAL RULES
+# =========================
+
+User-agent: *
+Allow: /
+
+# Block sensitive / useless paths
+Disallow: /admin/
+Disallow: /api/
+Disallow: /temp/
+Disallow: /private/
+Disallow: /server/
+Disallow: /internal/
+
+# Block file types (optional but good)
+Disallow: /*.zip$
+Disallow: /*.exe$
+Disallow: /*.rar$
+Disallow: /*.7z$
+
+# Prevent crawling query parameters (optional advanced SEO)
+Disallow: /*?*
+
+# Allow important assets
+Allow: /*.css$
+Allow: /*.js$
+Allow: /*.png$
+Allow: /*.jpg$
+Allow: /*.svg$
+
+# =========================
+# GOOGLE
+# =========================
+
+User-agent: Googlebot
+Allow: /
+Disallow: /admin/
+Disallow: /api/
+
+# =========================
+# BING
+# =========================
+
+User-agent: Bingbot
+Allow: /
+Disallow: /admin/
+Disallow: /api/
+
+# =========================
+# AI / LLM CRAWLERS
+# =========================
+
+User-agent: GPTBot
+Allow: /
+
+User-agent: ChatGPT-User
+Allow: /
+
+User-agent: ClaudeBot
+Allow: /
+
+User-agent: PerplexityBot
+Allow: /
+
+User-agent: YouBot
+Allow: /
+
+# =========================
+# SITEMAP
+# =========================
+
+Sitemap: https://qronetic.site/sitemap.xml

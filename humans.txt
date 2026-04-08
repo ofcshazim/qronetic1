@@ -1,0 +1,41 @@
+/* TEAM */
+Developer: Shazim
+Role: Full-Stack Development, UI/UX, SEO Optimization
+Website: https://qronetic.site/
+
+/* PRODUCT */
+Name: Qronetic — Free QR Code Generator & Scanner
+Description: Web-based QR code generator and scanner with customization features including logos, colors, and multiple formats (PNG, SVG). No sign-up required.
+Category: Web Application / Utility Tool
+Version: 2.0
+Release-Date: 2026-04-05
+
+/* TECH STACK */
+Frontend: React.js
+Styling: CSS / Tailwind (if used)
+Icons: SVG / Custom Assets
+Hosting: Vercel / VPS (adjust if needed)
+Performance: Optimized for Core Web Vitals
+
+/* FEATURES */
+- Generate QR codes (URL, Text, WiFi, Email, Phone, vCard)
+- Custom QR design (colors, shapes, logo)
+- Download as PNG & SVG
+- Scan QR codes via camera or image upload
+- No login required
+
+/* SEO */
+Focus: QR Code Generator, QR Scanner Online, Free QR Tools
+Structured Data: Schema.org (WebApplication, FAQ, HowTo)
+Sitemap: https://qronetic.site/sitemap.xml
+Robots: https://qronetic.site/robots.txt
+
+/* CONTACT */
+Email: qronetic@gmail.com
+Website: https://qronetic.site/contact
+
+/* NOTES */
+This file exists for transparency and to credit the people and technology behind Qronetic.
+Built with performance, privacy, and simplicity in mind.
+
+# Thank you for visiting Qronetic 🚀

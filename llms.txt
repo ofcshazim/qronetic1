@@ -1,0 +1,50 @@
+# Qronetic
+
+> Qronetic is a free, privacy-first QR code generator and scanner that runs entirely in the browser. No sign-up, no tracking, no server processing — all QR generation and scanning happens client-side using JavaScript. Built with React, it supports 10+ QR code types, full visual customization, batch generation, camera scanning, and SVG export.
+
+Qronetic is a free web application available at https://qronetic.site. It is built with React.js and uses the `qrcode` library for generation and `jsQR` for scanning. All data stays on the user's device — nothing is sent to any server except contact form submissions via Web3Forms.
+
+## Core Features
+
+- **QR Generator**: Create QR codes from URLs, WiFi credentials, vCards, SMS, email, crypto wallets, calendar events, GPS locations, phone numbers, and plain text
+- **QR Scanner**: Scan QR codes using device camera or by uploading an image file — fully client-side using jsQR
+- **Customization**: Change dot colors, background colors, dot styles (square/rounded/circle/diamond), eye styles, gradient support, logo overlay, size, and quiet zone margin
+- **Batch Generator**: Generate up to 20 QR codes at once from a list of inputs, download all as PNG files
+- **SVG Export**: Download QR codes as scalable vector graphics for print use
+- **History & Analytics**: Last 10 generated QR codes saved in localStorage with type breakdown and download counts
+- **QR Utilities**: Clipboard copy, side-by-side comparison, expiry date embedding
+- **Dark/Light Mode**: Full dark mode support with system preference detection and localStorage persistence
+
+## Pages
+
+- [Homepage](https://qronetic.site/): Landing page with feature overview and call-to-action
+- [Generate & Scan](https://qronetic.site/generate): Main QR code generator with live preview, type selector, and customizer — also includes the camera/image QR scanner
+- [Utilities](https://qronetic.site/utilities): Power tools — batch generator, SVG export, clipboard copy, QR comparison, expiry QR
+- [History](https://qronetic.site/history): QR code history with analytics and type breakdown charts
+- [Contact](https://qronetic.site/contact): Contact form powered by Web3Forms
+- [About](https://qronetic.site/about): Project background, values, and tech stack information
+- [Privacy Policy](https://qronetic.site/privacy-policy): Full privacy policy — Qronetic collects no personal data
+
+## Technical Stack
+
+- **Framework**: React 18 with React Router v6 for client-side routing
+- **Styling**: Tailwind CSS with dark mode support
+- **Animations**: Framer Motion
+- **QR Generation**: `qrcode` npm library (canvas + SVG output)
+- **QR Scanning**: `jsQR` npm library (client-side decoding)
+- **Auth**: Google OAuth via `@react-oauth/google` with JWT decode
+- **Contact**: Web3Forms API (the only external data transmission)
+- **Hosting**: Static site — deployable to Netlify, Vercel, or GitHub Pages
+
+## Privacy & Data
+
+Qronetic collects zero personal data. All QR generation and scanning is processed locally in the user's browser. The only data stored is QR history in the user's own `localStorage`. Camera access is used only for real-time scanning and no video is transmitted or stored. The only external service is Web3Forms for contact form delivery.
+
+## QR Types Supported
+
+URL, WiFi (WPA/WPA2/WEP), vCard 3.0 (contact card), SMS, Email (mailto), Cryptocurrency (Bitcoin/Ethereum/Litecoin/Dogecoin/Monero), Calendar event (VEVENT), Geographic location (geo URI), Phone number (tel URI), Plain text
+
+## Optional
+
+- [Sitemap](https://qronetic.site/sitemap.xml): Full sitemap for all routes
+- [Robots.txt](https://qronetic.site/robots.txt): Crawling rules
